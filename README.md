@@ -1,6 +1,17 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/FST-V/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=FST-VO&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FST-V&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FST-V&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
+
 # 💫 About Me:
 WebDev Beginner & Software Developer en formación, apasionado por la tecnología y la programación. Actualmente enfocado en fortalecer mis conocimientos en desarrollo de software, arquitectura/infraestructura, DB & AI. Me interesa construir aplicaciones escalables y bien estructuradas usando siempre código limpio y legible, combinando pensamiento lógico, y aprendizaje continuo. Me gusta explorar diferentes tecnologías y herramientas con el objetivo de evolucionar como desarrollador y convertir ideas en proyectos descartables, experimentales y funcionales.
-
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/gvjkmYTGgr) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ToledoCARP) 
